@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorio de Sistemas — Préstamos",
+  "description": "Aplicación web responsiva para el control de préstamos y devoluciones de equipos del laboratorio de sistemas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
