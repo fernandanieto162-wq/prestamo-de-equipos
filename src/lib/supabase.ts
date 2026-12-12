@@ -6,14 +6,12 @@ import {
   type PrestamosResponse,
 } from '../types/prestamo.ts';
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
-
-if (!supabaseUrl || !supabaseAnonKey) {
-  throw new Error(
-    'Faltan las variables VITE_SUPABASE_URL y VITE_SUPABASE_ANON_KEY en el entorno.',
-  );
-}
+const supabaseUrl =
+  import.meta.env.VITE_SUPABASE_URL ||
+  'https://ytinndqcxrzrifzsqyur.supabase.co';
+const supabaseAnonKey =
+  import.meta.env.VITE_SUPABASE_ANON_KEY ||
+  'sb_publishable_USZ3nTO2zwhefrLENzQzWQ_U8C3YIKE';
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
